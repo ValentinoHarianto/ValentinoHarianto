@@ -1,0 +1,207 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="Valentino Juan Sava Harianto — Creative Media, Video Production and Informatics Engineering">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B0F17" />
+      <stop offset="55%" stop-color="#0F1726" />
+      <stop offset="100%" stop-color="#132238" />
+    </linearGradient>
+
+    <radialGradient id="glowRight" cx="84%" cy="22%" r="48%">
+      <stop offset="0%" stop-color="#2563EB" stop-opacity="0.22" />
+      <stop offset="60%" stop-color="#1E3A5F" stop-opacity="0.08" />
+      <stop offset="100%" stop-color="#0B0F17" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="glowLeft" cx="14%" cy="88%" r="42%">
+      <stop offset="0%" stop-color="#1E3A5F" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#0B0F17" stop-opacity="0" />
+    </radialGradient>
+
+    <linearGradient id="topAccent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1E3A5F" />
+      <stop offset="48%" stop-color="#3B82F6" />
+      <stop offset="100%" stop-color="#1E3A5F" />
+    </linearGradient>
+
+    <linearGradient id="sweepGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#93C5FD" stop-opacity="0" />
+      <stop offset="50%" stop-color="#93C5FD" stop-opacity="0.9" />
+      <stop offset="100%" stop-color="#93C5FD" stop-opacity="0" />
+    </linearGradient>
+
+    <pattern id="viewfinderGrid" width="60" height="60" patternUnits="userSpaceOnUse">
+      <path d="M 60 0 L 0 0 0 60" fill="none" stroke="#FFFFFF" stroke-opacity="0.032" stroke-width="1" />
+    </pattern>
+
+    <clipPath id="roundedClip">
+      <rect x="0" y="0" width="1200" height="320" rx="14" ry="14" />
+    </clipPath>
+  </defs>
+
+  <style>
+    .kicker {
+      font-family: "Consolas", "SFMono-Regular", ui-monospace, monospace;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 3.2px;
+      fill: #93C5FD;
+    }
+    .name {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 44px;
+      font-weight: 700;
+      fill: #F8FAFC;
+      letter-spacing: -0.4px;
+    }
+    .tagline {
+      font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, Roboto, Arial, sans-serif;
+      font-size: 18px;
+      font-weight: 400;
+      fill: #CBD5E1;
+      letter-spacing: 0.3px;
+    }
+    .meta-label {
+      font-family: "Consolas", "SFMono-Regular", ui-monospace, monospace;
+      font-size: 10.5px;
+      font-weight: 700;
+      letter-spacing: 2.2px;
+      fill: #64748B;
+    }
+    .meta-val {
+      font-family: "Consolas", "SFMono-Regular", ui-monospace, monospace;
+      font-size: 13px;
+      fill: #E2E8F0;
+    }
+    .meta-val-accent {
+      font-family: "Consolas", "SFMono-Regular", ui-monospace, monospace;
+      font-size: 12.5px;
+      fill: #93C5FD;
+    }
+    .tc {
+      font-family: "Consolas", "SFMono-Regular", ui-monospace, monospace;
+      font-size: 11px;
+      letter-spacing: 1.5px;
+      fill: #64748B;
+    }
+
+    @keyframes pulseDot {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.25; }
+    }
+    @keyframes pulseRing {
+      0% { r: 4.5; opacity: 0.7; }
+      100% { r: 12; opacity: 0; }
+    }
+    @keyframes bracketBreath {
+      0%, 100% { opacity: 0.42; }
+      50% { opacity: 0.85; }
+    }
+    @keyframes scanSweep {
+      0% { transform: translateX(-280px); }
+      100% { transform: translateX(1480px); }
+    }
+    @keyframes barWaveA {
+      0%, 100% { transform: scaleY(0.32); }
+      50% { transform: scaleY(1); }
+    }
+    @keyframes barWaveB {
+      0%, 100% { transform: scaleY(0.88); }
+      50% { transform: scaleY(0.28); }
+    }
+    .rec-dot { animation: pulseDot 1.8s ease-in-out infinite; }
+    .rec-ring { animation: pulseRing 1.8s cubic-bezier(0.2, 0.8, 0.2, 1) infinite; }
+    .bracket { animation: bracketBreath 4.5s ease-in-out infinite; }
+    .sweep { animation: scanSweep 6.5s ease-in-out infinite; }
+
+    .bar { transform-box: fill-box; transform-origin: bottom center; }
+    .b1  { animation: barWaveA 1.5s ease-in-out 0.00s infinite; }
+    .b2  { animation: barWaveB 1.7s ease-in-out 0.15s infinite; }
+    .b3  { animation: barWaveA 1.4s ease-in-out 0.30s infinite; }
+    .b4  { animation: barWaveB 1.9s ease-in-out 0.10s infinite; }
+    .b5  { animation: barWaveA 1.6s ease-in-out 0.45s infinite; }
+    .b6  { animation: barWaveB 1.5s ease-in-out 0.25s infinite; }
+    .b7  { animation: barWaveA 1.8s ease-in-out 0.55s infinite; }
+    .b8  { animation: barWaveB 1.4s ease-in-out 0.35s infinite; }
+    .b9  { animation: barWaveA 1.7s ease-in-out 0.20s infinite; }
+    .b10 { animation: barWaveB 1.6s ease-in-out 0.50s infinite; }
+    .b11 { animation: barWaveA 1.5s ease-in-out 0.12s infinite; }
+    .b12 { animation: barWaveB 1.8s ease-in-out 0.40s infinite; }
+  </style>
+
+  <g clip-path="url(#roundedClip)">
+    <!-- Base obsidian-navy background -->
+    <rect width="1200" height="320" fill="url(#bgGrad)" />
+    <rect width="1200" height="320" fill="url(#glowRight)" />
+    <rect width="1200" height="320" fill="url(#glowLeft)" />
+    <rect width="1200" height="320" fill="url(#viewfinderGrid)" />
+
+    <!-- Top studio accent rule + smooth animated shimmer sweep -->
+    <rect x="0" y="0" width="1200" height="4" fill="url(#topAccent)" />
+    <rect class="sweep" x="0" y="0" width="240" height="4" fill="url(#sweepGrad)" />
+
+    <!-- Subtle cinema viewfinder corner brackets -->
+    <g class="bracket" fill="none" stroke="#94A3B8" stroke-width="1.5">
+      <path d="M 32 52 L 32 32 L 52 32" />
+      <path d="M 1148 32 L 1168 32 L 1168 52" />
+      <path d="M 32 268 L 32 288 L 52 288" />
+      <path d="M 1148 288 L 1168 288 L 1168 268" />
+    </g>
+
+    <!-- Left main editorial copy (always 100% crisp from frame 0) -->
+    <g>
+      <!-- Live indicator dot -->
+      <circle class="rec-ring" cx="72" cy="86" r="4.5" fill="none" stroke="#60A5FA" stroke-width="1.4" />
+      <circle class="rec-dot" cx="72" cy="86" r="4.5" fill="#60A5FA" />
+      <text x="88" y="90" class="kicker">CREATIVE MEDIA · VIDEO PRODUCTION · INFORMATICS</text>
+
+      <!-- Display Name -->
+      <text x="66" y="154" class="name">Valentino Juan Sava Harianto</text>
+
+      <!-- Tagline -->
+      <text x="66" y="194" class="tagline">Visual Storytelling. Built With Structure.</text>
+
+      <!-- Clean hairline divider -->
+      <line x1="66" y1="220" x2="540" y2="220" stroke="#334155" stroke-width="1" />
+
+      <!-- Compact role line -->
+      <text x="66" y="248" class="meta-val" fill="#CBD5E1">Video Editing  ·  Content Creation  ·  Live Multimedia  ·  Frontend &amp; UI/UX</text>
+    </g>
+
+    <!-- Vertical divider into right studio slate -->
+    <line x1="818" y1="68" x2="818" y2="256" stroke="#94A3B8" stroke-opacity="0.22" stroke-width="1" />
+
+    <!-- Right asymmetric metadata column -->
+    <g>
+      <text x="846" y="88" class="meta-label">BASE &amp; AVAILABILITY</text>
+      <text x="846" y="109" class="meta-val">Semarang, ID · Remote Worldwide</text>
+
+      <text x="846" y="144" class="meta-label">LIVE &amp; POST PIPELINE</text>
+      <text x="846" y="165" class="meta-val">CapCut · Photoshop · OBS · Resolume</text>
+
+      <text x="846" y="200" class="meta-label">WEB &amp; UI/UX STACK</text>
+      <text x="846" y="221" class="meta-val-accent">React · Next.js · TypeScript · Express</text>
+    </g>
+
+    <!-- Animated subtle timeline audio/video bars (bottom right) -->
+    <g transform="translate(846, 238)">
+      <text x="0" y="20" class="tc">TIMELINE // 24FPS</text>
+      <g transform="translate(154, 0)" fill="#60A5FA" fill-opacity="0.72">
+        <rect class="bar b1"  x="0"   y="4" width="3.5" height="20" rx="1.5" />
+        <rect class="bar b2"  x="9"   y="4" width="3.5" height="20" rx="1.5" />
+        <rect class="bar b3"  x="18"  y="4" width="3.5" height="20" rx="1.5" />
+        <rect class="bar b4"  x="27"  y="4" width="3.5" height="20" rx="1.5" />
+        <rect class="bar b5"  x="36"  y="4" width="3.5" height="20" rx="1.5" />
+        <rect class="bar b6"  x="45"  y="4" width="3.5" height="20" rx="1.5" />
+        <rect class="bar b7"  x="54"  y="4" width="3.5" height="20" rx="1.5" />
+        <rect class="bar b8"  x="63"  y="4" width="3.5" height="20" rx="1.5" />
+        <rect class="bar b9"  x="72"  y="4" width="3.5" height="20" rx="1.5" />
+        <rect class="bar b10" x="81"  y="4" width="3.5" height="20" rx="1.5" />
+        <rect class="bar b11" x="90"  y="4" width="3.5" height="20" rx="1.5" />
+        <rect class="bar b12" x="99"  y="4" width="3.5" height="20" rx="1.5" />
+      </g>
+    </g>
+
+    <!-- Subtle outer border -->
+    <rect x="0.75" y="0.75" width="1198.5" height="318.5" rx="14" ry="14" fill="none" stroke="#1E3A5F" stroke-opacity="0.75" stroke-width="1.5" />
+  </g>
+</svg>
