@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 132" width="1200" height="132" role="img" aria-label="End of Reel: Open for Creative Media and Frontend Roles in Semarang or Remote Worldwide">
+  <defs>
+    <pattern id="clapperStripesBlue" width="48" height="18" patternUnits="userSpaceOnUse">
+      <rect width="48" height="18" fill="#0F172A" />
+      <polygon points="0,18 14,0 32,0 18,18" fill="#3B82F6" fill-opacity="0.78" />
+    </pattern>
+    <clipPath id="footerBlueClip">
+      <rect x="0" y="0" width="1200" height="132" rx="10" ry="10" />
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#footerBlueClip)">
+    <rect width="1200" height="132" fill="#0B1120" />
+    <rect x="0" y="0" width="1200" height="18" fill="url(#clapperStripesBlue)" />
+    <line x1="0" y1="18" x2="1200" y2="18" stroke="#1E3A5F" stroke-width="1" />
+
+    <text x="36" y="56" font-family="Consolas, SFMono-Regular, ui-monospace, monospace" font-size="11" font-weight="700" letter-spacing="2" fill="#60A5FA">END OF REEL · AVAILABLE FOR OPPORTUNITIES</text>
+    <text x="36" y="88" font-family="Georgia, Times New Roman, serif" font-size="24" font-weight="700" fill="#F8FAFC">Open for Creative Media &amp; Frontend Roles</text>
+    <text x="36" y="111" font-family="Segoe UI, -apple-system, Helvetica, Arial, sans-serif" font-size="13" fill="#CBD5E1">Video Editor · Content Creator · Photographer &amp; Videographer · Multimedia Designer · Junior Frontend / UI-UX</text>
+
+    <line x1="874" y1="34" x2="874" y2="114" stroke="#1E3A5F" stroke-width="1" />
+    <text x="900" y="56" font-family="Consolas, SFMono-Regular, ui-monospace, monospace" font-size="10.5" font-weight="700" letter-spacing="1.6" fill="#94A3B8">LOCATION &amp; MODE</text>
+    <text x="900" y="79" font-family="Consolas, SFMono-Regular, ui-monospace, monospace" font-size="13" font-weight="600" fill="#F8FAFC">Semarang (On-site / Hybrid)</text>
+    <text x="900" y="102" font-family="Consolas, SFMono-Regular, ui-monospace, monospace" font-size="13" font-weight="600" fill="#60A5FA">100% Remote Worldwide</text>
+
+    <rect x="0.75" y="0.75" width="1198.5" height="130.5" rx="10" ry="10" fill="none" stroke="#1E3A5F" stroke-width="1.5" />
+  </g>
+</svg>
