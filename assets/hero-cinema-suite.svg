@@ -1,0 +1,310 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="1200" height="420" role="img" aria-label="Valentino Juan Sava Harianto: Director's Edit Suite, Creative Media, Video Production and Web Engineering">
+  <defs>
+    <linearGradient id="suiteBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0A0A0C" />
+      <stop offset="62%" stop-color="#111115" />
+      <stop offset="100%" stop-color="#171513" />
+    </linearGradient>
+
+    <radialGradient id="amberKeyLight" cx="88%" cy="14%" r="44%">
+      <stop offset="0%" stop-color="#E59A3C" stop-opacity="0.16" />
+      <stop offset="55%" stop-color="#E59A3C" stop-opacity="0.04" />
+      <stop offset="100%" stop-color="#0A0A0C" stop-opacity="0" />
+    </radialGradient>
+
+    <linearGradient id="amberClip" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#E59A3C" stop-opacity="0.26" />
+      <stop offset="100%" stop-color="#E59A3C" stop-opacity="0.14" />
+    </linearGradient>
+
+    <linearGradient id="stoneClip" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#3B3A42" stop-opacity="0.72" />
+      <stop offset="100%" stop-color="#27272E" stop-opacity="0.72" />
+    </linearGradient>
+
+    <clipPath id="frameClip">
+      <rect x="0" y="0" width="1200" height="420" rx="12" ry="12" />
+    </clipPath>
+  </defs>
+
+  <style>
+    .mono-label {
+      font-family: "Consolas", "SFMono-Regular", ui-monospace, monospace;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 1.8px;
+      fill: #9A948A;
+    }
+    .mono-amber {
+      font-family: "Consolas", "SFMono-Regular", ui-monospace, monospace;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 1.8px;
+      fill: #E59A3C;
+    }
+    .mono-bright {
+      font-family: "Consolas", "SFMono-Regular", ui-monospace, monospace;
+      font-size: 12px;
+      font-weight: 600;
+      fill: #F4EFE6;
+    }
+    .hero-name {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 46px;
+      font-weight: 700;
+      fill: #F4EFE6;
+      letter-spacing: -0.6px;
+    }
+    .hero-sub {
+      font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif;
+      font-size: 18px;
+      font-weight: 400;
+      fill: #D6D0C4;
+      letter-spacing: 0.2px;
+    }
+    .role-strip {
+      font-family: "Consolas", "SFMono-Regular", ui-monospace, monospace;
+      font-size: 12.5px;
+      font-weight: 500;
+      fill: #C7C0B4;
+    }
+    .stat-num {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 24px;
+      font-weight: 700;
+      fill: #E59A3C;
+    }
+    .stat-desc {
+      font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif;
+      font-size: 12px;
+      fill: #C7C0B4;
+    }
+    .track-id {
+      font-family: "Consolas", "SFMono-Regular", ui-monospace, monospace;
+      font-size: 10.5px;
+      font-weight: 700;
+      fill: #9A948A;
+    }
+    .clip-txt {
+      font-family: "Consolas", "SFMono-Regular", ui-monospace, monospace;
+      font-size: 10px;
+      font-weight: 600;
+      fill: #F4EFE6;
+      letter-spacing: 0.4px;
+    }
+    .ruler-txt {
+      font-family: "Consolas", "SFMono-Regular", ui-monospace, monospace;
+      font-size: 9.5px;
+      fill: #8E887E;
+    }
+
+    @keyframes tallyPulse {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.28; }
+    }
+    @keyframes playheadScrub {
+      0% { transform: translateX(0px); }
+      72% { transform: translateX(915px); }
+      88% { transform: translateX(915px); }
+      100% { transform: translateX(0px); }
+    }
+    @keyframes vuMeterA {
+      0%, 100% { transform: scaleY(0.30); }
+      45% { transform: scaleY(1); }
+      75% { transform: scaleY(0.55); }
+    }
+    @keyframes vuMeterB {
+      0%, 100% { transform: scaleY(0.82); }
+      40% { transform: scaleY(0.28); }
+      80% { transform: scaleY(0.95); }
+    }
+
+    .rec-dot { animation: tallyPulse 1.9s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
+    .playhead { animation: playheadScrub 11s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
+    .vu { transform-box: fill-box; transform-origin: bottom center; }
+    .v1 { animation: vuMeterA 1.3s ease-in-out 0.00s infinite; }
+    .v2 { animation: vuMeterB 1.5s ease-in-out 0.12s infinite; }
+    .v3 { animation: vuMeterA 1.2s ease-in-out 0.24s infinite; }
+    .v4 { animation: vuMeterB 1.6s ease-in-out 0.08s infinite; }
+    .v5 { animation: vuMeterA 1.4s ease-in-out 0.32s infinite; }
+    .v6 { animation: vuMeterB 1.3s ease-in-out 0.18s infinite; }
+    .v7 { animation: vuMeterA 1.5s ease-in-out 0.40s infinite; }
+    .v8 { animation: vuMeterB 1.2s ease-in-out 0.28s infinite; }
+
+    @media (prefers-reduced-motion: reduce) {
+      .rec-dot, .playhead, .vu { animation: none !important; }
+    }
+  </style>
+
+  <g clip-path="url(#frameClip)">
+    <!-- Base matte cinema surface + single top-right tungsten key light -->
+    <rect width="1200" height="420" fill="url(#suiteBg)" />
+    <rect width="1200" height="420" fill="url(#amberKeyLight)" />
+
+    <!-- Top Edit Suite Slate Bar -->
+    <rect x="0" y="0" width="1200" height="42" fill="#131317" />
+    <line x1="0" y1="42" x2="1200" y2="42" stroke="#27272F" stroke-width="1" />
+
+    <!-- Camera Tally & Timecode -->
+    <circle class="rec-dot" cx="34" cy="21" r="4.5" fill="#E0483E" />
+    <text x="48" y="25" class="mono-bright">REC</text>
+    <text x="84" y="25" class="mono-label">00:24:16:08</text>
+    <line x1="196" y1="12" x2="196" y2="30" stroke="#2D2D36" stroke-width="1" />
+    <text x="212" y="25" class="mono-amber">DIRECTOR'S EDIT SUITE</text>
+
+    <!-- Right Slate Technical Readout -->
+    <text x="790" y="25" class="mono-label">SEMARANG, ID · REMOTE WORLDWIDE</text>
+    <line x1="1084" y1="12" x2="1084" y2="30" stroke="#2D2D36" stroke-width="1" />
+    <text x="1100" y="25" class="mono-bright">24.00 FPS</text>
+
+    <!-- Viewfinder Corner Brackets (inside main frame) -->
+    <g fill="none" stroke="#E59A3C" stroke-opacity="0.45" stroke-width="1.4">
+      <path d="M 32 76 L 32 60 L 48 60" />
+      <path d="M 1152 60 L 1168 60 L 1168 76" />
+      <path d="M 32 238 L 32 254 L 48 254" />
+      <path d="M 1152 254 L 1168 254 L 1168 238" />
+    </g>
+
+    <!-- Left Focal Editorial Block (70% width) -->
+    <g>
+      <text x="58" y="96" class="mono-amber">CREATIVE MEDIA · LIVE MULTIMEDIA · INFORMATICS ENGINEERING</text>
+      <text x="56" y="154" class="hero-name">Valentino Juan Sava Harianto</text>
+      <text x="58" y="191" class="hero-sub">Visual Storytelling, Engineered With Precision.</text>
+      <line x1="58" y1="212" x2="540" y2="212" stroke="#2B2B33" stroke-width="1" />
+      <text x="58" y="236" class="role-strip">Video Editor · Content Creator · Stage Visuals (OBS, Resolume) · React &amp; Next.js</text>
+    </g>
+
+    <!-- Right Asymmetric Inspector Column (30% width, real verified facts only) -->
+    <line x1="826" y1="68" x2="826" y2="246" stroke="#27272F" stroke-width="1" />
+    <g transform="translate(856, 76)">
+      <text x="0" y="14" class="stat-num">~60%</text>
+      <text x="86" y="12" class="mono-bright">VIDEO OUTPUT</text>
+      <text x="86" y="28" class="stat-desc">Across 3 IG channels (@bemscu, @soerats2026)</text>
+
+      <line x1="0" y1="48" x2="292" y2="48" stroke="#22222A" stroke-width="1" />
+
+      <text x="0" y="78" class="stat-num">2+ YRS</text>
+      <text x="98" y="74" class="mono-bright">LIVE PRODUCTION</text>
+      <text x="98" y="90" class="stat-desc">Camera, Lighting, OBS &amp; Resolume Arena</text>
+
+      <line x1="0" y1="110" x2="292" y2="110" stroke="#22222A" stroke-width="1" />
+
+      <text x="0" y="140" class="stat-num">S1 CS</text>
+      <text x="86" y="136" class="mono-bright">SCU SEMARANG</text>
+      <text x="86" y="152" class="stat-desc">Informatics Undergrad &amp; Web Builder</text>
+    </g>
+
+    <!-- Bottom Signature Multi-Track NLE Timeline -->
+    <rect x="0" y="268" width="1200" height="152" fill="#0E0E12" />
+    <line x1="0" y1="268" x2="1200" y2="268" stroke="#2B2B33" stroke-width="1" />
+
+    <!-- Track Header Column -->
+    <rect x="0" y="269" width="118" height="151" fill="#131318" />
+    <line x1="118" y1="269" x2="118" y2="420" stroke="#26262E" stroke-width="1" />
+
+    <!-- Timecode Ruler -->
+    <rect x="119" y="269" width="1081" height="24" fill="#121216" />
+    <line x1="119" y1="293" x2="1200" y2="293" stroke="#23232B" stroke-width="1" />
+    <g class="ruler-txt">
+      <text x="136" y="285">00:00</text>
+      <text x="316" y="285">00:15</text>
+      <text x="496" y="285">00:30</text>
+      <text x="676" y="285">00:45</text>
+      <text x="856" y="285">01:00</text>
+      <text x="1036" y="285">01:15</text>
+    </g>
+    <!-- Ruler Ticks -->
+    <g stroke="#34343F" stroke-width="1">
+      <line x1="136" y1="288" x2="136" y2="293" />
+      <line x1="226" y1="290" x2="226" y2="293" />
+      <line x1="316" y1="288" x2="316" y2="293" />
+      <line x1="406" y1="290" x2="406" y2="293" />
+      <line x1="496" y1="288" x2="496" y2="293" />
+      <line x1="586" y1="290" x2="586" y2="293" />
+      <line x1="676" y1="288" x2="676" y2="293" />
+      <line x1="766" y1="290" x2="766" y2="293" />
+      <line x1="856" y1="288" x2="856" y2="293" />
+      <line x1="946" y1="290" x2="946" y2="293" />
+      <line x1="1036" y1="288" x2="1036" y2="293" />
+      <line x1="1126" y1="290" x2="1126" y2="293" />
+    </g>
+
+    <!-- Track Horizontal Lane Lines -->
+    <line x1="0" y1="324" x2="1200" y2="324" stroke="#1C1C23" stroke-width="1" />
+    <line x1="0" y1="355" x2="1200" y2="355" stroke="#1C1C23" stroke-width="1" />
+    <line x1="0" y1="386" x2="1200" y2="386" stroke="#1C1C23" stroke-width="1" />
+
+    <!-- Track Labels -->
+    <text x="18" y="313" class="track-id">V2  STAGE</text>
+    <text x="18" y="344" class="track-id">V1  REELS</text>
+    <text x="18" y="375" class="track-id">FX  WEB/UI</text>
+    <text x="18" y="406" class="track-id">A1  MIX</text>
+
+    <!-- V2 STAGE Clips (Asymmetric real production blocks) -->
+    <g>
+      <rect x="136" y="298" width="248" height="21" rx="3" fill="url(#stoneClip)" stroke="#4C4A54" stroke-width="1" />
+      <text x="146" y="312" class="clip-txt">SOERATS_STAGE_CAM_A.MOV</text>
+
+      <rect x="404" y="298" width="292" height="21" rx="3" fill="url(#amberClip)" stroke="#E59A3C" stroke-opacity="0.7" stroke-width="1" />
+      <text x="414" y="312" class="clip-txt">RESOLUME_ARENA_LIVE_CUE.DXV</text>
+
+      <rect x="748" y="298" width="262" height="21" rx="3" fill="url(#stoneClip)" stroke="#4C4A54" stroke-width="1" />
+      <text x="758" y="312" class="clip-txt">OBS_MULTICAM_BROADCAST.MKV</text>
+    </g>
+
+    <!-- V1 REELS Clips -->
+    <g>
+      <rect x="136" y="329" width="336" height="21" rx="3" fill="url(#amberClip)" stroke="#E59A3C" stroke-opacity="0.75" stroke-width="1" />
+      <text x="146" y="343" class="clip-txt">BEMSCU_CAMPAIGN_REEL_60PCT.MP4</text>
+
+      <rect x="488" y="329" width="224" height="21" rx="3" fill="url(#stoneClip)" stroke="#4C4A54" stroke-width="1" />
+      <text x="498" y="343" class="clip-txt">EVENT_RECAP_COLORGRADE.MP4</text>
+
+      <rect x="724" y="329" width="330" height="21" rx="3" fill="url(#amberClip)" stroke="#E59A3C" stroke-opacity="0.65" stroke-width="1" />
+      <text x="734" y="343" class="clip-txt">KINGDOMFUNCLUB_SHORTFORM_EDIT.MP4</text>
+    </g>
+
+    <!-- FX WEB / UI Clips -->
+    <g>
+      <rect x="218" y="360" width="286" height="21" rx="3" fill="url(#stoneClip)" stroke="#52525E" stroke-width="1" />
+      <text x="228" y="374" class="clip-txt">PERKAP_UNIKA_REACT_PWA.TSX</text>
+
+      <rect x="530" y="360" width="298" height="21" rx="3" fill="url(#stoneClip)" stroke="#52525E" stroke-width="1" />
+      <text x="540" y="374" class="clip-txt">POKEMON_TCG_LIVE_SYNC.JS</text>
+
+      <rect x="850" y="360" width="210" height="21" rx="3" fill="url(#stoneClip)" stroke="#52525E" stroke-width="1" />
+      <text x="860" y="374" class="clip-txt">NEXTJS_PORTFOLIO.TSX</text>
+    </g>
+
+    <!-- A1 MIX Audio Waveform Bed + Live VU Meter -->
+    <g>
+      <rect x="136" y="391" width="924" height="21" rx="3" fill="#15151B" stroke="#2D2D37" stroke-width="1" />
+      <!-- Static subtle waveform texture across A1 -->
+      <path d="M 148 402 L 154 396 L 160 407 L 166 398 L 174 405 L 182 395 L 190 408 L 198 399 L 208 404 L 216 396 L 226 407 L 236 397 L 246 406 L 258 395 L 270 408 L 282 399 L 294 404 L 306 396 L 318 408 L 330 397 L 342 405 L 354 395 L 366 407 L 378 398 L 392 405 L 406 395 L 420 408 L 434 399 L 448 404 L 462 396 L 476 408 L 490 396 L 504 406 L 518 395 L 532 407 L 546 398 L 560 405 L 574 396 L 588 408 L 602 397 L 616 405 L 630 396 L 644 407 L 658 398 L 672 405 L 686 395 L 700 408 L 714 399 L 728 404 L 742 396 L 756 408 L 770 397 L 784 405 L 798 395 L 812 407 L 826 398 L 840 405 L 854 396 L 868 408 L 882 397 L 896 406 L 910 395 L 924 407 L 938 398 L 952 405 L 966 396 L 980 407 L 994 398 L 1008 405 L 1022 397 L 1036 405 L 1048 401" fill="none" stroke="#E59A3C" stroke-opacity="0.48" stroke-width="1.2" />
+    </g>
+
+    <!-- Live Master Audio Meter (Far Right Panel) -->
+    <rect x="1080" y="294" width="120" height="126" fill="#111115" />
+    <line x1="1080" y1="294" x2="1080" y2="420" stroke="#26262E" stroke-width="1" />
+    <text x="1104" y="314" class="track-id">MASTER dB</text>
+    <g transform="translate(1106, 326)" fill="#E59A3C" fill-opacity="0.82">
+      <rect class="vu v1" x="0"  y="12" width="5" height="64" rx="1.5" />
+      <rect class="vu v2" x="9"  y="12" width="5" height="64" rx="1.5" />
+      <rect class="vu v3" x="18" y="12" width="5" height="64" rx="1.5" />
+      <rect class="vu v4" x="27" y="12" width="5" height="64" rx="1.5" />
+      <rect class="vu v5" x="36" y="12" width="5" height="64" rx="1.5" />
+      <rect class="vu v6" x="45" y="12" width="5" height="64" rx="1.5" />
+      <rect class="vu v7" x="54" y="12" width="5" height="64" rx="1.5" />
+      <rect class="vu v8" x="63" y="12" width="5" height="64" rx="1.5" />
+    </g>
+
+    <!-- Animated Amber NLE Playhead -->
+    <g class="playhead">
+      <polygon points="131,269 141,269 141,277 136,283 131,277" fill="#E59A3C" />
+      <line x1="136" y1="283" x2="136" y2="420" stroke="#E59A3C" stroke-width="1.6" />
+    </g>
+
+    <!-- Crisp Outer Frame Border -->
+    <rect x="0.75" y="0.75" width="1198.5" height="418.5" rx="12" ry="12" fill="none" stroke="#2B2B33" stroke-width="1.5" />
+  </g>
+</svg>

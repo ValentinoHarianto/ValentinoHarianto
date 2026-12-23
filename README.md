@@ -1,106 +1,127 @@
 <div align="center">
-  <img src="./assets/hero-banner.svg" alt="Valentino Juan Sava Harianto — Creative Media, Video Production & Informatics Engineering" width="100%" />
+  <img src="./assets/hero-cinema-suite.svg" alt="Valentino Juan Sava Harianto Director's Edit Suite banner with live NLE timeline" width="1200" height="420" />
 
   <br />
+  <br />
 
-  <a href="https://deploy-portfolio-website-three.vercel.app/">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2600&pause=900&color=60A5FA&center=true&vCenter=true&width=760&height=42&lines=Video+Editor+%26+Short-Form+Content+Creator;Live+Multimedia+%C2%B7+Camera+%C2%B7+OBS+%C2%B7+Resolume+%C2%B7+Lighting;Informatics+Engineering+Student+%40+SCU+(Semarang);Frontend+%26+UI%2FUX+Builder+%C2%B7+React+%26+Next.js" alt="Animated role typing headline" />
-  </a>
-
-  <p>
-    <a href="https://deploy-portfolio-website-three.vercel.app/">
-      <img src="https://img.shields.io/badge/Portfolio-Website-1E3A5F?style=for-the-badge&logo=vercel&logoColor=F8FAFC" alt="Portfolio Website" />
-    </a>
-    <a href="https://www.linkedin.com/in/valentino-harianto/">
-      <img src="https://img.shields.io/badge/LinkedIn-Profile-0F172A?style=for-the-badge&logo=linkedin&logoColor=93C5FD" alt="LinkedIn" />
-    </a>
-    <a href="https://drive.google.com/drive/folders/1wsjLDBjSbjhH-vu9sdwBZ39IZPwWDtx_?usp=drive_link">
-      <img src="https://img.shields.io/badge/Video_%26_Photo-Archive-1E3A5F?style=for-the-badge&logo=googledrive&logoColor=F8FAFC" alt="Google Drive Archive" />
-    </a>
-    <a href="https://instagram.com/valensavan">
-      <img src="https://img.shields.io/badge/Instagram-%40valensavan-0F172A?style=for-the-badge&logo=instagram&logoColor=93C5FD" alt="Instagram" />
-    </a>
-    <a href="mailto:vlntino.jsh@gmail.com">
-      <img src="https://img.shields.io/badge/Email-Contact-1E3A5F?style=for-the-badge&logo=gmail&logoColor=F8FAFC" alt="Email" />
-    </a>
+  <p align="center">
+    <a href="https://deploy-portfolio-website-three.vercel.app/"><img src="./assets/btn-portfolio.svg" alt="Watch Portfolio Website" width="216" height="44" /></a>&nbsp;
+    <a href="https://drive.google.com/drive/folders/1wsjLDBjSbjhH-vu9sdwBZ39IZPwWDtx_?usp=drive_link"><img src="./assets/btn-drive.svg" alt="Open Video and Photo Archive on Google Drive" width="220" height="44" /></a>&nbsp;
+    <a href="https://www.linkedin.com/in/valentino-harianto/"><img src="./assets/btn-linkedin.svg" alt="Connect on LinkedIn" width="170" height="44" /></a>&nbsp;
+    <a href="https://instagram.com/valensavan"><img src="./assets/btn-instagram.svg" alt="Follow Instagram @valensavan" width="198" height="44" /></a>&nbsp;
+    <a href="mailto:vlntino.jsh@gmail.com"><img src="./assets/btn-email.svg" alt="Send Email to Valentino" width="148" height="44" /></a>
   </p>
 </div>
 
----
+<br />
 
-### About
+### 01 / Contact Sheet: Live Production & Short-Form Video
 
-I am **Valentino Juan Sava Harianto**, an **Informatics Engineering** undergraduate at **Soegijapranata Catholic University (SCU)** based in **Semarang, Indonesia**, combining 2+ years of hands-on visual production with modern web and UI/UX engineering.
-
-- **Video & Content Production:** Contributed **~60% of total video output** across three active Instagram channels (`@bemscu`, `@soerats2026`, `@kingdomfunclub`) — covering planning, copywriting, shooting, and final edits.
-- **Live Multimedia & Stage Operations:** Operate cameras, stage lighting, **OBS Studio**, and **Resolume Arena** for recurring large-scale events, delivering polished event recaps and visual archives.
-- **Web & UI/UX Engineering:** Build responsive, user-focused web applications with **React.js**, **Next.js**, **TypeScript**, and **Express.js**.
-- **Open to:** `Video Editor`, `Content Creator`, `Photographer / Videographer`, `Multimedia Designer`, and `Junior Frontend / UI-UX` roles (**Semarang On-site/Hybrid** or **100% Remote Worldwide**).
-
----
-
-### Selected Work
+I am **Valentino Juan Sava Harianto**, an Informatics Engineering undergraduate at **Soegijapranata Catholic University (SCU)** in **Semarang, Indonesia**. Over the past 2+ years, I have combined hands-on visual production (short-form editing, stage photography, live event visuals) with full-stack web and UI/UX builds.
 
 <table>
   <tr>
-    <td width="50%" valign="top">
-      <h4><a href="https://github.com/ValentinoHarianto/Deploy-portfolio-website">Portfolio Website</a></h4>
-      Personal creative media, photography, and web engineering portfolio built with <strong>Next.js</strong> and <strong>TypeScript</strong>.<br /><br />
-      <a href="https://deploy-portfolio-website-three.vercel.app/">Live Site ↗</a>
+    <td width="33.3%" align="center">
+      <a href="https://drive.google.com/drive/folders/1wsjLDBjSbjhH-vu9sdwBZ39IZPwWDtx_?usp=drive_link">
+        <img src="./assets/showcase/live-stage.jpg" alt="Live stage musical performance photographed by Valentino" width="320" height="213" />
+      </a>
+      <br />
+      <sub><strong>FRAME 01A</strong> · Stage Performance &amp; Lighting</sub>
     </td>
-    <td width="50%" valign="top">
-      <h4><a href="https://github.com/ValentinoHarianto/perkap-frontend">PERKAP UNIKA — Equipment Lending Portal</a></h4>
-      Full-stack campus equipment borrowing portal with Google campus authentication, <strong>React PWA</strong> frontend, and decoupled <strong>Express.js</strong> API.<br /><br />
-      <a href="https://perkap-frontend.vercel.app">Frontend ↗</a> · <a href="https://github.com/ValentinoHarianto/perkap-backend">Backend Repo ↗</a>
+    <td width="33.3%" align="center">
+      <a href="https://drive.google.com/drive/folders/1wsjLDBjSbjhH-vu9sdwBZ39IZPwWDtx_?usp=drive_link">
+        <img src="./assets/showcase/campus-stage.jpg" alt="SCU campus award documentation photographed by Valentino" width="320" height="213" />
+      </a>
+      <br />
+      <sub><strong>FRAME 02B</strong> · BEM SCU &amp; Soerats Coverage</sub>
     </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h4><a href="https://github.com/ValentinoHarianto/tournament-tcg">Pokémon TCG Tracker — Live Board</a></h4>
-      Two-player interactive match board &amp; damage counter with real-time room-code synchronization, turn/Bo3 tracking, and POV switching.<br /><br />
-      <a href="https://github.com/ValentinoHarianto/tournament-tcg">Repository ↗</a>
-    </td>
-    <td width="50%" valign="top">
-      <h4><a href="https://drive.google.com/drive/folders/1wsjLDBjSbjhH-vu9sdwBZ39IZPwWDtx_?usp=drive_link">Video, Photo &amp; Live Multimedia Archive</a></h4>
-      Short-form Reels/TikTok edits, campus documentation (<code>@bemscu</code>, <code>@soerats2026</code>), and live stage multimedia recaps.<br /><br />
-      <a href="https://drive.google.com/drive/folders/1wsjLDBjSbjhH-vu9sdwBZ39IZPwWDtx_?usp=drive_link">Open Google Drive ↗</a>
+    <td width="33.3%" align="center">
+      <a href="https://drive.google.com/drive/folders/1wsjLDBjSbjhH-vu9sdwBZ39IZPwWDtx_?usp=drive_link">
+        <img src="./assets/showcase/event-crowd.jpg" alt="Community live event atmosphere photographed by Valentino" width="320" height="213" />
+      </a>
+      <br />
+      <sub><strong>FRAME 03C</strong> · Live Event Multimedia</sub>
     </td>
   </tr>
 </table>
 
----
+<details>
+  <summary><strong>Inspect Production Breakdown (Channels, Live Rig &amp; Deliverables)</strong></summary>
+  <br />
+  <ul>
+    <li><strong>BEM SCU &amp; Soerats (2025 to 2026, Information &amp; Media Staff):</strong> Planned content calendars, wrote promotional copy, shot event coverage, and contributed <strong>~60% of total video output</strong> across <a href="https://www.instagram.com/bemscu/"><code>@bemscu</code></a>, <a href="https://www.instagram.com/soerats2026/"><code>@soerats2026</code></a>, and <a href="https://www.instagram.com/kingdomfunclub/"><code>@kingdomfunclub</code></a>.</li>
+    <li><strong>Church &amp; Community Multimedia Crew (2024 to Present):</strong> Operated cameras, stage lighting, <strong>OBS Studio</strong>, and <strong>Resolume Arena</strong> for live shows, followed by post-production edits and organized visual archives.</li>
+    <li><strong>Full Media Archive:</strong> Browse curated short-form edits, photo sets, broadcast recaps, and graphic work in the <a href="https://drive.google.com/drive/folders/1wsjLDBjSbjhH-vu9sdwBZ39IZPwWDtx_?usp=drive_link">Google Drive Portfolio Folder</a>.</li>
+  </ul>
+</details>
 
-### Core Toolkit
+<br />
 
-**Creative Media & Live Production**
+### 02 / Featured Builds: Web & Interactive UI
 
-![Video Editing](https://img.shields.io/badge/Video_Editing-1E3A5F?style=for-the-badge&logo=vlcmediaplayer&logoColor=F8FAFC)
-![CapCut](https://img.shields.io/badge/CapCut-0F172A?style=for-the-badge&logo=bytedance&logoColor=93C5FD)
-![Adobe Photoshop](https://img.shields.io/badge/Adobe_Photoshop-1E3A5F?style=for-the-badge&logo=adobephotoshop&logoColor=F8FAFC)
-![Canva](https://img.shields.io/badge/Canva-0F172A?style=for-the-badge&logo=canva&logoColor=93C5FD)
-![OBS Studio](https://img.shields.io/badge/OBS_Studio-1E3A5F?style=for-the-badge&logo=obsstudio&logoColor=F8FAFC)
-![Resolume Arena](https://img.shields.io/badge/Resolume_Arena-0F172A?style=for-the-badge&logo=videolan&logoColor=93C5FD)
-![Camera & Lighting](https://img.shields.io/badge/Camera_%26_Lighting-1E3A5F?style=for-the-badge&logo=canon&logoColor=F8FAFC)
+<table>
+  <tr>
+    <td width="52%" valign="middle">
+      <a href="https://perkap-frontend.vercel.app">
+        <img src="./assets/showcase/perkap-unika.png" alt="PERKAP UNIKA campus equipment lending web portal preview" width="480" height="300" />
+      </a>
+    </td>
+    <td width="48%" valign="middle">
+      <sub><strong>BUILD 01 · FULL-STACK WEB &amp; PWA</strong></sub>
+      <h4><a href="https://github.com/ValentinoHarianto/perkap-frontend">PERKAP UNIKA: Equipment Lending Portal</a></h4>
+      <p>Campus equipment borrowing system for Universitas Katolik Soegijapranata featuring restricted Google Campus authentication, a responsive <strong>React + Vite PWA</strong> client, and a decoupled <strong>Express.js</strong> REST API.</p>
+      <p><code>React.js</code> <code>TypeScript</code> <code>Vite</code> <code>Express.js</code> <code>PWA</code></p>
+      <p>
+        <a href="https://perkap-frontend.vercel.app"><strong>Open Live Portal</strong></a> &nbsp;|&nbsp;
+        <a href="https://github.com/ValentinoHarianto/perkap-frontend">Frontend Source</a> &nbsp;|&nbsp;
+        <a href="https://github.com/ValentinoHarianto/perkap-backend">Backend API</a>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="48%" valign="middle">
+      <sub><strong>BUILD 02 · REAL-TIME INTERACTIVE WEB</strong></sub>
+      <h4><a href="https://github.com/ValentinoHarianto/tournament-tcg">Pokemon TCG Tracker: Live Match Board</a></h4>
+      <p>Two-player tabletop match board and damage counter in Indonesian with real-time room-code synchronization, Bo3 score tracking, POV flip, Prize Card management, and 5-to-8 Bench expansion (Area Zero).</p>
+      <p><code>TypeScript</code> <code>JavaScript</code> <code>Firebase Hosting</code> <code>Real-Time Sync</code> <code>UI/UX</code></p>
+      <p>
+        <a href="https://github.com/ValentinoHarianto/tournament-tcg"><strong>Inspect Repository</strong></a>
+      </p>
+    </td>
+    <td width="52%" valign="middle">
+      <a href="https://github.com/ValentinoHarianto/tournament-tcg">
+        <img src="./assets/showcase/poke-tcg.png" alt="Pokemon TCG Tracker two-player live board and damage counter interface" width="480" height="300" />
+      </a>
+    </td>
+  </tr>
+</table>
 
-**Web, UI/UX & Engineering**
+> **BUILD 03 · PERSONAL PORTFOLIO (`Next.js` + `TypeScript`):** Filterable creative documentation gallery, role-based skill lenses, and downloadable CV in one responsive site. [Watch Live Portfolio](https://deploy-portfolio-website-three.vercel.app/) | [View Source Repo](https://github.com/ValentinoHarianto/Deploy-portfolio-website)
 
-![TypeScript](https://img.shields.io/badge/TypeScript-0F172A?style=for-the-badge&logo=typescript&logoColor=93C5FD)
-![JavaScript](https://img.shields.io/badge/JavaScript-1E3A5F?style=for-the-badge&logo=javascript&logoColor=F8FAFC)
-![React](https://img.shields.io/badge/React-0F172A?style=for-the-badge&logo=react&logoColor=93C5FD)
-![Next.js](https://img.shields.io/badge/Next.js-1E3A5F?style=for-the-badge&logo=nextdotjs&logoColor=F8FAFC)
-![Express.js](https://img.shields.io/badge/Express.js-0F172A?style=for-the-badge&logo=express&logoColor=93C5FD)
-![PHP](https://img.shields.io/badge/PHP-1E3A5F?style=for-the-badge&logo=php&logoColor=F8FAFC)
-![Python](https://img.shields.io/badge/Python-0F172A?style=for-the-badge&logo=python&logoColor=93C5FD)
-![Firebase](https://img.shields.io/badge/Firebase-1E3A5F?style=for-the-badge&logo=firebase&logoColor=F8FAFC)
+<br />
 
----
+### 03 / Studio Signal Flow & Toolkit
 
-### Contribution Activity
+<div align="center">
+  <img src="./assets/studio-pipeline.svg" alt="Studio signal flow connecting Capture and Live Stage, Edit Suite and Content, and Code and Interfaces" width="1200" height="264" />
+</div>
+
+<br />
+
+### 04 / Contribution Activity
 
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ValentinoHarianto/ValentinoHarianto/output/github-contribution-grid-snake-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ValentinoHarianto/ValentinoHarianto/output/github-contribution-grid-snake.svg" />
-    <img alt="Animated GitHub contribution grid snake" src="https://raw.githubusercontent.com/ValentinoHarianto/ValentinoHarianto/output/github-contribution-grid-snake-dark.svg" width="100%" />
+    <img alt="Animated GitHub contribution grid snake" src="https://raw.githubusercontent.com/ValentinoHarianto/ValentinoHarianto/output/github-contribution-grid-snake-dark.svg" width="1200" height="200" />
   </picture>
+</div>
+
+<br />
+
+<div align="center">
+  <a href="mailto:vlntino.jsh@gmail.com">
+    <img src="./assets/footer-slate.svg" alt="End of Reel: Open for Creative Media and Frontend Roles in Semarang or Remote Worldwide" width="1200" height="132" />
+  </a>
 </div>

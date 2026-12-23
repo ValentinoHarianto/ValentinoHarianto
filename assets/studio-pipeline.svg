@@ -1,0 +1,134 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 264" width="1200" height="264" role="img" aria-label="Studio Signal Flow: Capture and Live Stage, Edit Suite and Story, Code and Interfaces">
+  <defs>
+    <clipPath id="pipeClip">
+      <rect x="0" y="0" width="1200" height="264" rx="12" ry="12" />
+    </clipPath>
+  </defs>
+
+  <style>
+    .eyebrow {
+      font-family: "Consolas", "SFMono-Regular", ui-monospace, monospace;
+      font-size: 10.5px;
+      font-weight: 700;
+      letter-spacing: 1.8px;
+      fill: #E59A3C;
+    }
+    .stage-title {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 21px;
+      font-weight: 700;
+      fill: #F4EFE6;
+    }
+    .stage-sub {
+      font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif;
+      font-size: 12.5px;
+      fill: #A8A29E;
+    }
+    .chip-text {
+      font-family: "Consolas", "SFMono-Regular", ui-monospace, monospace;
+      font-size: 11px;
+      font-weight: 600;
+      fill: #E7E1D6;
+    }
+    .cable-label {
+      font-family: "Consolas", "SFMono-Regular", ui-monospace, monospace;
+      font-size: 9.5px;
+      font-weight: 700;
+      letter-spacing: 1.2px;
+      fill: #9A948A;
+    }
+    @keyframes signalFlow {
+      0% { stroke-dashoffset: 36; }
+      100% { stroke-dashoffset: 0; }
+    }
+    .signal-line {
+      stroke-dasharray: 6 12;
+      animation: signalFlow 2.2s linear infinite;
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .signal-line { animation: none !important; }
+    }
+  </style>
+
+  <g clip-path="url(#pipeClip)">
+    <rect width="1200" height="264" fill="#0B0B0D" />
+
+    <!-- Top Header Rail -->
+    <rect x="0" y="0" width="1200" height="36" fill="#131317" />
+    <line x1="0" y1="36" x2="1200" y2="36" stroke="#26262E" stroke-width="1" />
+    <text x="28" y="22" class="eyebrow">STUDIO SIGNAL FLOW</text>
+    <text x="206" y="22" class="cable-label">HOW PRODUCTION CRAFT MEETS FRONTEND ENGINEERING</text>
+
+    <!-- Asymmetric Patchbay Modules (340px / 370px / 370px with live routed patch cables) -->
+    <!-- Module 01: Capture & Live Stage -->
+    <rect x="28" y="56" width="340" height="184" rx="8" fill="#141419" stroke="#282832" stroke-width="1" />
+    <text x="48" y="84" class="eyebrow">01 / CAPTURE &amp; LIVE STAGE</text>
+    <text x="48" y="112" class="stage-title">On-Set &amp; Broadcast Ops</text>
+    <text x="48" y="134" class="stage-sub">Live event visuals, camera framing, stage lighting.</text>
+
+    <rect x="48" y="152" width="112" height="26" rx="4" fill="#1D1D24" stroke="#30303C" stroke-width="1" />
+    <text x="60" y="169" class="chip-text">OBS Studio</text>
+    <rect x="168" y="152" width="136" height="26" rx="4" fill="#1D1D24" stroke="#30303C" stroke-width="1" />
+    <text x="180" y="169" class="chip-text">Resolume Arena</text>
+
+    <rect x="48" y="188" width="134" height="26" rx="4" fill="#1D1D24" stroke="#30303C" stroke-width="1" />
+    <text x="60" y="205" class="chip-text">Camera &amp; Photo</text>
+    <rect x="190" y="188" width="126" height="26" rx="4" fill="#1D1D24" stroke="#30303C" stroke-width="1" />
+    <text x="202" y="205" class="chip-text">Stage Lighting</text>
+
+    <!-- Connector Cable 1 -> 2 -->
+    <line x1="368" y1="148" x2="412" y2="148" stroke="#2D2D38" stroke-width="2" />
+    <line class="signal-line" x1="368" y1="148" x2="412" y2="148" stroke="#E59A3C" stroke-width="2" />
+    <circle cx="368" cy="148" r="3.5" fill="#E59A3C" />
+    <circle cx="412" cy="148" r="3.5" fill="#E59A3C" />
+
+    <!-- Module 02: Edit Suite & Story (Primary Focal Module with Amber Top Accent) -->
+    <rect x="412" y="56" width="376" height="184" rx="8" fill="#161519" stroke="#E59A3C" stroke-opacity="0.55" stroke-width="1.2" />
+    <rect x="412" y="56" width="376" height="3" rx="1.5" fill="#E59A3C" />
+    <text x="432" y="84" class="eyebrow">02 / EDIT SUITE &amp; CONTENT</text>
+    <text x="432" y="112" class="stage-title">Post-Production &amp; Reels</text>
+    <text x="432" y="134" class="stage-sub">Pacing, scripting, visual design, social storytelling.</text>
+
+    <rect x="432" y="152" width="84" height="26" rx="4" fill="#231D15" stroke="#E59A3C" stroke-opacity="0.5" stroke-width="1" />
+    <text x="444" y="169" class="chip-text">CapCut</text>
+    <rect x="524" y="152" width="128" height="26" rx="4" fill="#231D15" stroke="#E59A3C" stroke-opacity="0.5" stroke-width="1" />
+    <text x="536" y="169" class="chip-text">Premiere / AE</text>
+    <rect x="660" y="152" width="106" height="26" rx="4" fill="#1D1D24" stroke="#30303C" stroke-width="1" />
+    <text x="672" y="169" class="chip-text">Photoshop</text>
+
+    <rect x="432" y="188" width="76" height="26" rx="4" fill="#1D1D24" stroke="#30303C" stroke-width="1" />
+    <text x="444" y="205" class="chip-text">Canva</text>
+    <rect x="516" y="188" width="112" height="26" rx="4" fill="#1D1D24" stroke="#30303C" stroke-width="1" />
+    <text x="528" y="205" class="chip-text">Copywriting</text>
+    <rect x="636" y="188" width="130" height="26" rx="4" fill="#1D1D24" stroke="#30303C" stroke-width="1" />
+    <text x="648" y="205" class="chip-text">Reels &amp; TikTok</text>
+
+    <!-- Connector Cable 2 -> 3 -->
+    <line x1="788" y1="148" x2="832" y2="148" stroke="#2D2D38" stroke-width="2" />
+    <line class="signal-line" x1="788" y1="148" x2="832" y2="148" stroke="#E59A3C" stroke-width="2" />
+    <circle cx="788" cy="148" r="3.5" fill="#E59A3C" />
+    <circle cx="832" cy="148" r="3.5" fill="#E59A3C" />
+
+    <!-- Module 03: Code & Interfaces -->
+    <rect x="832" y="56" width="340" height="184" rx="8" fill="#141419" stroke="#282832" stroke-width="1" />
+    <text x="852" y="84" class="eyebrow">03 / CODE &amp; INTERFACES</text>
+    <text x="852" y="112" class="stage-title">Web &amp; UI/UX Systems</text>
+    <text x="852" y="134" class="stage-sub">Shipping responsive apps from design to API.</text>
+
+    <rect x="852" y="152" width="96" height="26" rx="4" fill="#1D1D24" stroke="#30303C" stroke-width="1" />
+    <text x="864" y="169" class="chip-text">React.js</text>
+    <rect x="956" y="152" width="90" height="26" rx="4" fill="#1D1D24" stroke="#30303C" stroke-width="1" />
+    <text x="968" y="169" class="chip-text">Next.js</text>
+    <rect x="1054" y="152" width="98" height="26" rx="4" fill="#1D1D24" stroke="#30303C" stroke-width="1" />
+    <text x="1064" y="169" class="chip-text">TypeScript</text>
+
+    <rect x="852" y="188" width="106" height="26" rx="4" fill="#1D1D24" stroke="#30303C" stroke-width="1" />
+    <text x="864" y="205" class="chip-text">Express.js</text>
+    <rect x="966" y="188" width="92" height="26" rx="4" fill="#1D1D24" stroke="#30303C" stroke-width="1" />
+    <text x="978" y="205" class="chip-text">Firebase</text>
+    <rect x="1066" y="188" width="86" height="26" rx="4" fill="#1D1D24" stroke="#30303C" stroke-width="1" />
+    <text x="1076" y="205" class="chip-text">PHP / Py</text>
+
+    <rect x="0.75" y="0.75" width="1198.5" height="262.5" rx="12" ry="12" fill="none" stroke="#2B2B33" stroke-width="1.5" />
+  </g>
+</svg>
