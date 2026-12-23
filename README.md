@@ -108,18 +108,6 @@ I am **Valentino Juan Sava Harianto**, an Informatics Engineering undergraduate 
 
 <br />
 
-### 04 / Contribution Activity
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ValentinoHarianto/ValentinoHarianto/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ValentinoHarianto/ValentinoHarianto/output/github-contribution-grid-snake.svg" />
-    <img alt="Animated GitHub contribution grid snake" src="https://raw.githubusercontent.com/ValentinoHarianto/ValentinoHarianto/output/github-contribution-grid-snake-dark.svg" width="880" height="192" />
-  </picture>
-</div>
-
-<br />
-
 <div align="center">
   <a href="mailto:vlntino.jsh@gmail.com">
     <img src="./assets/footer-slate.svg" alt="End of Reel: Open for Creative Media and Frontend Roles in Semarang or Remote Worldwide" width="1200" height="132" />
