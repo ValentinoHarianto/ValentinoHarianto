@@ -6,8 +6,8 @@
 
   <p align="center">
     <a href="https://deploy-portfolio-website-three.vercel.app/"><img src="./assets/btn-portfolio.svg" alt="Watch Portfolio Website" width="216" height="44" /></a>&nbsp;
-    <a href="https://drive.google.com/drive/folders/1wsjLDBjSbjhH-vu9sdwBZ39IZPwWDtx_?usp=drive_link"><img src="./assets/btn-drive.svg" alt="Open Video and Photo Archive on Google Drive" width="220" height="44" /></a>&nbsp;
-    <a href="https://www.linkedin.com/in/valentino-harianto/"><img src="./assets/btn-linkedin.svg" alt="Connect on LinkedIn" width="170" height="44" /></a>&nbsp;
+    <a href="https://drive.google.com/drive/folders/1wsjLDBjSbjhH-vu9sdwBZ39IZPwWDtx_?usp=drive_link"><img src="./assets/btn-drive.svg" alt="Open Video and Photo Archive on Google Drive" width="220" height="44" /></a><br />
+    <a href="https://www.linkedin.com/in/valentino-harianto/"><img src="./assets/btn-linkedin.svg" alt="Connect on LinkedIn" width="144" height="44" /></a>&nbsp;
     <a href="https://instagram.com/valensavan"><img src="./assets/btn-instagram.svg" alt="Follow Instagram @valensavan" width="198" height="44" /></a>&nbsp;
     <a href="mailto:vlntino.jsh@gmail.com"><img src="./assets/btn-email.svg" alt="Send Email to Valentino" width="148" height="44" /></a>
   </p>
@@ -114,7 +114,7 @@ I am **Valentino Juan Sava Harianto**, an Informatics Engineering undergraduate 
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ValentinoHarianto/ValentinoHarianto/output/github-contribution-grid-snake-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ValentinoHarianto/ValentinoHarianto/output/github-contribution-grid-snake.svg" />
-    <img alt="Animated GitHub contribution grid snake" src="https://raw.githubusercontent.com/ValentinoHarianto/ValentinoHarianto/output/github-contribution-grid-snake-dark.svg" width="1200" height="200" />
+    <img alt="Animated GitHub contribution grid snake" src="https://raw.githubusercontent.com/ValentinoHarianto/ValentinoHarianto/output/github-contribution-grid-snake-dark.svg" width="880" height="192" />
   </picture>
 </div>
 

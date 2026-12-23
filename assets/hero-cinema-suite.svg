@@ -175,19 +175,19 @@
     </g>
 
     <!-- Right Asymmetric Inspector Column (30% width, real verified facts only) -->
-    <line x1="826" y1="68" x2="826" y2="246" stroke="#27272F" stroke-width="1" />
-    <g transform="translate(856, 76)">
+    <line x1="816" y1="68" x2="816" y2="246" stroke="#27272F" stroke-width="1" />
+    <g transform="translate(840, 76)">
       <text x="0" y="14" class="stat-num">~60%</text>
       <text x="86" y="12" class="mono-bright">VIDEO OUTPUT</text>
-      <text x="86" y="28" class="stat-desc">Across 3 IG channels (@bemscu, @soerats2026)</text>
+      <text x="86" y="28" class="stat-desc">3 IG channels (@bemscu, @soerats2026)</text>
 
-      <line x1="0" y1="48" x2="292" y2="48" stroke="#22222A" stroke-width="1" />
+      <line x1="0" y1="48" x2="306" y2="48" stroke="#22222A" stroke-width="1" />
 
       <text x="0" y="78" class="stat-num">2+ YRS</text>
       <text x="98" y="74" class="mono-bright">LIVE PRODUCTION</text>
-      <text x="98" y="90" class="stat-desc">Camera, Lighting, OBS &amp; Resolume Arena</text>
+      <text x="98" y="90" class="stat-desc">Camera, Lighting, OBS &amp; Resolume</text>
 
-      <line x1="0" y1="110" x2="292" y2="110" stroke="#22222A" stroke-width="1" />
+      <line x1="0" y1="110" x2="306" y2="110" stroke="#22222A" stroke-width="1" />
 
       <text x="0" y="140" class="stat-num">S1 CS</text>
       <text x="86" y="136" class="mono-bright">SCU SEMARANG</text>
