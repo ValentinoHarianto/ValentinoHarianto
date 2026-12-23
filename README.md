@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/hero-cinema-suite.svg" alt="Valentino Juan Sava Harianto Director's Edit Suite banner with live NLE timeline" width="1200" height="420" />
+  <img src="./assets/hero-cinema-suite-v2.svg" alt="Valentino Juan Sava Harianto Director's Edit Suite banner with live NLE timeline" width="1200" height="420" />
 
   <br />
   <br />
@@ -7,7 +7,7 @@
   <p align="center">
     <a href="https://deploy-portfolio-website-three.vercel.app/"><img src="./assets/btn-portfolio.svg" alt="Watch Portfolio Website" width="216" height="44" /></a>&nbsp;
     <a href="https://drive.google.com/drive/folders/1wsjLDBjSbjhH-vu9sdwBZ39IZPwWDtx_?usp=drive_link"><img src="./assets/btn-drive.svg" alt="Open Video and Photo Archive on Google Drive" width="220" height="44" /></a><br />
-    <a href="https://www.linkedin.com/in/valentino-harianto/"><img src="./assets/btn-linkedin.svg" alt="Connect on LinkedIn" width="144" height="44" /></a>&nbsp;
+    <a href="https://www.linkedin.com/in/valentino-harianto/"><img src="./assets/btn-linkedin-v2.svg" alt="Connect on LinkedIn" width="144" height="44" /></a>&nbsp;
     <a href="https://instagram.com/valensavan"><img src="./assets/btn-instagram.svg" alt="Follow Instagram @valensavan" width="198" height="44" /></a>&nbsp;
     <a href="mailto:vlntino.jsh@gmail.com"><img src="./assets/btn-email.svg" alt="Send Email to Valentino" width="148" height="44" /></a>
   </p>
